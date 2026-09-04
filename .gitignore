@@ -2,8 +2,6 @@
 **/target/
 node_modules/
 dist/
-.env
-.env.*
 !.env.example
 *.log
 .DS_Store
@@ -14,3 +12,7 @@ PR_ISSUE_19.md
 PR_ISSUE_20.md
 PR_ISSUE_21.md
 AGENTS.md
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
